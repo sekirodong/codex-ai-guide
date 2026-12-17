@@ -1,129 +1,194 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'AI 开发者部署指南',
-  description: 'Claude Code、Codex CLI、OpenClaw、Hermes Agent 与 CC Switch 完整部署教程',
+  title: 'Personal AI Empowerment Guide',
+  description: '从电脑零基础到使用 Codex 与搭建个人 AI 助手的中文开源实战教程，整合 Claude Code、Codex CLI、OpenClaw、Hermes 与 CC Switch 部署指南',
   lang: 'zh-CN',
-  base: '/claude-code-/',
+  // GitHub Pages 部署路径（与仓库名 codex-ai-guide 保持一致）
+  base: '/codex-ai-guide/',
 
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
       {
-        text: '开始之前',
+        text: '六阶段教程',
         items: [
-          { text: '环境准备（npm / Node.js / pip）', link: '/guide/prerequisites' },
-          { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
-          { text: 'AI CLI 常用命令与 Token 中转', link: '/guide/ai-cli-commands' },
+          { text: '01 环境准备（Win & Mac）', link: '/learn/01-environment' },
+          { text: '02 AI 认知与资源选择', link: '/learn/02-ai-basics' },
+          { text: '03 Codex 入门与实战', link: '/learn/03-codex-practice' },
+          { text: '04 Skills / MCP / RAG', link: '/learn/04-skills-mcp-rag' },
+          { text: '05 Agent 与自动化', link: '/learn/05-agent-automation' },
+          { text: '06 个人 AI 助手', link: '/learn/06-personal-assistant' },
         ],
       },
       {
-        text: 'Claude Code',
+        text: '环境与代理',
         items: [
-          { text: '简介', link: '/claude-code/' },
-          { text: '快速上手（Datawhale）', link: '/claude-code/quickstart' },
-          { text: '多系统安装指南', link: '/claude-code/windows-install' },
-          { text: 'Cursor 集成', link: '/claude-code/cursor-integration' },
+          { text: 'Node.js / Python / Git 环境', link: '/guide/prerequisites' },
+          { text: 'FlClash 网络代理配置', link: '/guide/proxy' },
+          { text: 'AI CLI 命令与 Token 中转', link: '/guide/ai-cli-commands' },
         ],
       },
       {
-        text: 'OpenAI Codex CLI',
+        text: '多工具手册',
         items: [
-          { text: '简介', link: '/codex/' },
-          { text: '官方快速启动', link: '/codex/quickstart' },
-          { text: '多系统安装教程', link: '/codex/multi-system-install' },
-          { text: 'AWS Agent 编排', link: '/codex/aws-orchestrator' },
-        ],
-      },
-      {
-        text: '更多工具',
-        items: [
-          { text: 'OpenClaw 部署指南', link: '/openclaw/' },
-          { text: 'Hermes Agent 部署指南', link: '/hermes/' },
+          { text: 'OpenAI Codex CLI', link: '/codex/' },
+          { text: 'Claude Code', link: '/claude-code/' },
           { text: 'CC Switch 统一管理', link: '/cc-switch/' },
+          { text: 'OpenClaw 个人助手', link: '/openclaw/' },
+          { text: 'Hermes Agent', link: '/hermes/' },
+        ],
+      },
+      {
+        text: '资源与 FAQ',
+        items: [
+          { text: '精选 B 站视频（≤10）', link: '/resources/bilibili-videos' },
+          { text: '可借鉴开源项目', link: '/resources/open-source-projects' },
+          { text: '账号验证与接码风险', link: '/resources/sms-and-account-safety' },
+          { text: '常见问题 FAQ 与求助', link: '/faq/' },
         ],
       },
     ],
 
     sidebar: {
-      '/guide/': [
+      '/learn/': [
         {
-          text: '开始之前',
+          text: '六阶段学习主线',
           items: [
-            { text: '环境准备（npm / Node.js / pip）', link: '/guide/prerequisites' },
-            { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
-            { text: 'AI CLI 常用命令与 Token 中转', link: '/guide/ai-cli-commands' },
+            { text: '01 环境准备（Win & Mac）', link: '/learn/01-environment' },
+            { text: '02 AI 基础认知与资源选择', link: '/learn/02-ai-basics' },
+            { text: '03 Codex 入门与实战', link: '/learn/03-codex-practice' },
+            { text: '04 扩展能力：Skills / MCP / RAG', link: '/learn/04-skills-mcp-rag' },
+            { text: '05 Agent 与自动化', link: '/learn/05-agent-automation' },
+            { text: '06 个人 AI 助手实战', link: '/learn/06-personal-assistant' },
           ],
         },
         {
-          text: '工具文档',
+          text: '常用配套手册',
           items: [
-            { text: 'Claude Code', link: '/claude-code/' },
+            { text: 'Node / Python 环境安装', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理配置', link: '/guide/proxy' },
+            { text: '精选 B 站视频', link: '/resources/bilibili-videos' },
+            { text: '常见问题 FAQ', link: '/faq/' },
+          ],
+        },
+      ],
+      '/resources/': [
+        {
+          text: '资料索引与研究',
+          items: [
+            { text: '精选 B 站视频（≤10 个）', link: '/resources/bilibili-videos' },
+            { text: '可借鉴开源项目拆解', link: '/resources/open-source-projects' },
+            { text: '账号验证与 SMS 接码风险', link: '/resources/sms-and-account-safety' },
+          ],
+        },
+        {
+          text: '返回主线',
+          items: [
+            { text: '01 环境准备', link: '/learn/01-environment' },
+            { text: '02 AI 基础认知', link: '/learn/02-ai-basics' },
+            { text: '常见问题 FAQ', link: '/faq/' },
+          ],
+        },
+      ],
+      '/faq/': [
+        {
+          text: '排错与安全',
+          items: [
+            { text: '8 大阶段 FAQ 与求助指南', link: '/faq/' },
+          ],
+        },
+        {
+          text: '六阶段主线',
+          items: [
+            { text: '01 环境准备', link: '/learn/01-environment' },
+            { text: '02 AI 基础认知', link: '/learn/02-ai-basics' },
+            { text: '03 Codex 实战', link: '/learn/03-codex-practice' },
+            { text: '04 Skills / MCP / RAG', link: '/learn/04-skills-mcp-rag' },
+            { text: '05 Agent 与自动化', link: '/learn/05-agent-automation' },
+            { text: '06 个人 AI 助手', link: '/learn/06-personal-assistant' },
+          ],
+        },
+      ],
+      '/guide/': [
+        {
+          text: '环境与网络准备',
+          items: [
+            { text: '01 环境准备总览（零基础）', link: '/learn/01-environment' },
+            { text: 'Node.js / npm / pip / uv 安装', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理配置', link: '/guide/proxy' },
+            { text: 'AI CLI 命令速查与 Token 中转', link: '/guide/ai-cli-commands' },
+          ],
+        },
+        {
+          text: '多工具部署手册',
+          items: [
             { text: 'OpenAI Codex CLI', link: '/codex/' },
+            { text: 'Claude Code', link: '/claude-code/' },
             { text: 'OpenClaw', link: '/openclaw/' },
             { text: 'Hermes Agent', link: '/hermes/' },
-            { text: 'CC Switch', link: '/cc-switch/' },
+            { text: 'CC Switch 统一管理', link: '/cc-switch/' },
           ],
         },
       ],
       '/claude-code/': [
         {
-          text: '开始之前',
+          text: '前置准备',
           items: [
-            { text: '环境准备（npm / Node.js）', link: '/guide/prerequisites' },
-            { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
+            { text: '01 环境准备（零基础）', link: '/learn/01-environment' },
+            { text: 'Node.js / npm 安装', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理', link: '/guide/proxy' },
           ],
         },
         {
           text: 'Claude Code',
           items: [
-            { text: '简介与概述', link: '/claude-code/' },
+            { text: '简介', link: '/claude-code/' },
             { text: '快速上手（Datawhale）', link: '/claude-code/quickstart' },
             { text: '多系统安装指南', link: '/claude-code/windows-install' },
             { text: 'Cursor 集成', link: '/claude-code/cursor-integration' },
           ],
         },
         {
-          text: '相关工具',
+          text: '配套工具',
           items: [
+            { text: 'AI CLI 命令速查', link: '/guide/ai-cli-commands' },
             { text: 'CC Switch 统一管理', link: '/cc-switch/' },
-            { text: 'OpenClaw', link: '/openclaw/' },
-            { text: 'Hermes Agent', link: '/hermes/' },
           ],
         },
       ],
       '/codex/': [
         {
-          text: '开始之前',
+          text: '前置准备与主线',
           items: [
-            { text: '环境准备（npm / Node.js 22+）', link: '/guide/prerequisites' },
-            { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
+            { text: '03 Codex 零基础实战（主线）', link: '/learn/03-codex-practice' },
+            { text: 'Node.js / npm 安装', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理', link: '/guide/proxy' },
           ],
         },
         {
-          text: 'OpenAI Codex CLI',
+          text: 'OpenAI Codex CLI 参考',
           items: [
-            { text: '简介与概述', link: '/codex/' },
+            { text: '简介', link: '/codex/' },
             { text: '官方快速启动', link: '/codex/quickstart' },
             { text: '多系统安装教程', link: '/codex/multi-system-install' },
-            { text: 'AWS Agent 编排', link: '/codex/aws-orchestrator' },
+            { text: 'AWS Agent 编排（进阶）', link: '/codex/aws-orchestrator' },
           ],
         },
         {
-          text: '相关工具',
+          text: '配套工具',
           items: [
+            { text: 'AI CLI 命令速查', link: '/guide/ai-cli-commands' },
             { text: 'CC Switch 统一管理', link: '/cc-switch/' },
-            { text: 'OpenClaw', link: '/openclaw/' },
-            { text: 'Hermes Agent', link: '/hermes/' },
           ],
         },
       ],
       '/openclaw/': [
         {
-          text: '开始之前',
+          text: '前置准备',
           items: [
-            { text: '环境准备（npm / Node.js 22+）', link: '/guide/prerequisites' },
-            { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
+            { text: 'Node.js 22+ 环境准备', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理', link: '/guide/proxy' },
           ],
         },
         {
@@ -133,8 +198,9 @@ export default defineConfig({
           ],
         },
         {
-          text: '相关工具',
+          text: '相关阅读',
           items: [
+            { text: '06 个人 AI 助手实战', link: '/learn/06-personal-assistant' },
             { text: 'Hermes Agent', link: '/hermes/' },
             { text: 'CC Switch 统一管理', link: '/cc-switch/' },
           ],
@@ -142,10 +208,10 @@ export default defineConfig({
       ],
       '/hermes/': [
         {
-          text: '开始之前',
+          text: '前置准备',
           items: [
-            { text: '环境准备（Python / pip / uv）', link: '/guide/prerequisites' },
-            { text: '网络代理（FlClash + 机场）', link: '/guide/proxy' },
+            { text: 'Python / pip / uv 环境准备', link: '/guide/prerequisites' },
+            { text: 'FlClash 网络代理', link: '/guide/proxy' },
           ],
         },
         {
@@ -155,8 +221,9 @@ export default defineConfig({
           ],
         },
         {
-          text: '相关工具',
+          text: '相关阅读',
           items: [
+            { text: '06 个人 AI 助手实战', link: '/learn/06-personal-assistant' },
             { text: 'OpenClaw', link: '/openclaw/' },
             { text: 'CC Switch 统一管理', link: '/cc-switch/' },
           ],
@@ -172,8 +239,8 @@ export default defineConfig({
         {
           text: '管理的工具',
           items: [
-            { text: 'Claude Code', link: '/claude-code/' },
             { text: 'OpenAI Codex CLI', link: '/codex/' },
+            { text: 'Claude Code', link: '/claude-code/' },
             { text: 'OpenClaw', link: '/openclaw/' },
             { text: 'Hermes Agent', link: '/hermes/' },
           ],
@@ -182,12 +249,12 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/farion1231/cc-switch' },
+      { icon: 'github', link: 'https://github.com/sekirodong/codex-ai-guide' },
     ],
 
     footer: {
-      message: '基于开源社区教程整理',
-      copyright: 'Copyright © 2026',
+      message: 'Personal AI Empowerment Guide · 开源图文实战教程（资料核验日期：2026-12-17）',
+      copyright: 'Copyright © 2026 sekirodong',
     },
 
     search: {

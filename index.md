@@ -2,66 +2,60 @@
 layout: home
 
 hero:
-  name: "AI 开发者部署指南"
-  text: "Claude Code · Codex · OpenClaw · Hermes"
-  tagline: 覆盖 Windows / macOS / Linux，六款 AI CLI 工具从安装到统一管理一站式教程
+  name: "Personal AI Empowerment Guide"
+  text: "从电脑零基础到个人 AI 助手"
+  tagline: 面向中文零基础用户的六阶段开源实战教程（Windows & MacBook 双平台对照），同时整合 Claude Code · Codex · OpenClaw · Hermes · CC Switch 部署手册
   actions:
     - theme: brand
-      text: CC Switch 统一管理
-      link: /cc-switch/
+      text: 从零开始学习（01 环境准备）
+      link: /learn/01-environment
     - theme: brand
-      text: Claude Code 快速上手
-      link: /claude-code/
+      text: FlClash 代理配置
+      link: /guide/proxy
     - theme: alt
-      text: AI CLI 命令速查
+      text: Codex 实战教程
+      link: /learn/03-codex-practice
+    - theme: alt
+      text: 常见问题 FAQ
+      link: /faq/
+    - theme: alt
+      text: 多工具部署手册
       link: /guide/ai-cli-commands
-    - theme: alt
-      text: OpenClaw 部署
-      link: /openclaw/
-    - theme: alt
-      text: Hermes Agent
-      link: /hermes/
 
 features:
-  - icon: 🔀
-    title: CC Switch 统一管理平台
-    details: 开源桌面应用，一个界面管理 Claude Code、Codex、OpenClaw、Hermes Agent 等六款工具。50+ 提供商预设、一键切换、MCP 双向同步、云端配置同步。
-    link: /cc-switch/
-    linkText: 查看详情
-
-  - icon: 🚀
-    title: Claude Code 核心指南
-    details: 基于 Datawhale easy-vibe 教程，涵盖安装、CLAUDE.md 配置、@ 上下文引用、双击 Esc 回退等进阶操作。
-    link: /claude-code/quickstart
-    linkText: 查看教程
-
-  - icon: 🌐
-    title: 多系统安装指南
-    details: 覆盖 Windows、macOS、Linux 三平台，Claude Code 与 Codex CLI 均提供 nvm、Homebrew、WSL2 的完整安装流程。
-    link: /claude-code/windows-install
-    linkText: 查看教程
-
-  - icon: ⚡
-    title: AI CLI 命令速查与 Token 中转
-    details: 汇总 Claude Code、Codex、Hermes、OpenClaw 常用命令、使用建议，并推荐 AstrlinkAI Token 中转站，附价格表模板与接入方式。
-    link: /guide/ai-cli-commands
-    linkText: 查看指南
-
-  - icon: 🦞
-    title: OpenClaw 部署指南
-    details: 自托管个人 AI 助手，接入 WhatsApp、Telegram、Discord 等 20+ 消息平台，本地运行 Gateway 守护进程，支持终端命令执行与文件读写。
-    link: /openclaw/
-    linkText: 查看教程
+  - icon: 🖥️
+    title: 01 环境准备（Win & Mac）
+    details: 从零讲清文件与路径、软件安装、Git、终端、Node/Python 环境，以及 FlClash 跨平台代理与网络排错。
+    link: /learn/01-environment
+    linkText: 开始第一阶段
 
   - icon: 🧠
-    title: Hermes Agent 部署指南
-    details: Nous Research 开源的自进化 AI 代理，内置学习闭环自动创建技能，支持 10+ 模型提供商（含国内）与 22 个消息平台，pip/curl 一键安装。
-    link: /hermes/
-    linkText: 查看教程
+    title: 02 AI 认知与成本路线
+    details: 讲透大模型、Token、上下文与模型分类，提供免费 / 低成本 / 付费云端 / 本地模型四条预算路线与硬件建议。
+    link: /learn/02-ai-basics
+    linkText: 进入第二阶段
 
-  - icon: ☁️
-    title: AWS Agent 编排方案
-    details: 结合 tmux 在服务器或 Docker 容器内编排多个 AI Agent，处理 --no-alt-screen 挂起问题，适合自动化工作流部署。
-    link: /codex/aws-orchestrator
-    linkText: 查看教程
+  - icon: 🛠️
+    title: 03 Codex 入门与实战
+    details: 从安装登录、工作区、任务描述到文件处理、结果审查与 Git 回退，独立完成一个可交付的小任务。
+    link: /learn/03-codex-practice
+    linkText: 进入第三阶段
+
+  - icon: 🧩
+    title: 04 扩展能力：Skills · MCP · RAG
+    details: 先学会用现成能力，再亲手完成至少 1 个 Skill、1 个只读 MCP 和 1 个基础 RAG 知识库实验。
+    link: /learn/04-skills-mcp-rag
+    linkText: 进入第四阶段
+
+  - icon: 🤖
+    title: 05 Agent 与 06 个人助手
+    details: 掌握 Agent Loop、审批边界与成本控制，最终把规则、Skills、MCP、RAG 整合成自己的个人 AI 助手。
+    link: /learn/06-personal-assistant
+    linkText: 查看综合实战
+
+  - icon: 📚
+    title: 精选视频 · 开源拆解 · 多工具生态
+    details: 收录 ≤10 个精选 B 站辅助视频、代表开源项目 6 问拆解，并整合 Claude Code、CC Switch、OpenClaw、Hermes 部署指南。
+    link: /resources/bilibili-videos
+    linkText: 浏览资源索引
 ---
