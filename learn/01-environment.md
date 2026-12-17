@@ -95,8 +95,8 @@ git config --global user.name "你的英文昵称"
 git config --global user.email "your-email@example.com"
 ```
 
-### 第 5 步：装好运行底座（Node.js，装 Codex 必用）
-Codex 是基于 Node.js 跑的（你可以把它理解为“让 AI 工具能启动的运行底座”，要求 22 以上版本）。
+### 第 5 步：装好运行底座（Node.js，装命令行工具 / MCP 时用到）
+如果你在第 3 关直接装 **Codex 桌面端应用**，这一步可以先略过；等后面要用命令行版 Codex CLI、Claude Code 或接 MCP 工具时，再回来装 Node.js（要求 22 以上版本）即可。
 👉 按你的电脑系统照抄这里的几行命令就行：**[Node.js 与 Python 一键安装指南](/guide/prerequisites)**
 
 ::: warning 一条安全底线
