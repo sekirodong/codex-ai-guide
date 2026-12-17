@@ -29,9 +29,9 @@
 2. **登录账号**：打开应用，登录你的 ChatGPT 账号（如果遇到手机号验证，请先看 [账号验证与风险说明](/resources/sms-and-account-safety)）。
 3. **切换到 Codex**：在应用左侧边栏找到并点开 **Codex**，就可以直接选择电脑上的文件夹开始干活了。
 
-### 方式 B：命令行版 Codex CLI（备选，适合用第三方 API 密钥或习惯终端的用户）
+### 方式 B：命令行版 Codex CLI（备选，适合习惯终端的用户）
 
-如果你走的是**按量 API / 第三方中转站**路线，或者更习惯在黑框里操作，可以装命令行版（需要第 1 章装好的 Node.js 22+）：
+如果你更习惯在黑框里操作，可以装命令行版（需要第 1 章装好的 Node.js 22+）：
 
 ```bash
 # 1. 安装并检查版本
@@ -42,28 +42,74 @@ codex --version
 codex login
 ```
 
-如果使用官方 API 或第三方中转站密钥，在黑框里先设好密钥再运行 `codex`：
+---
+
+## 三、怎么接入 API Key（附 AstrlinkAI 中转站手把手教程）
+
+如果你没有海外信用卡买官方会员，或者想**按量付费、花多少算多少**，直接通过中转站接入 API Key 是最省事的办法。
+
+### 第 1 步：去中转站拿到你的 API Key
+
+推荐使用我们的常用中转站：**AstrlinkAI**
+- **官网入口**：<https://app.astrlinkai.xyz/>（`astrlinkai.xyz`）
+- **为什么推荐**：国内访问稳定、支持统一充值管理，**同一个后台的密钥还能同时给 Codex、Claude Code、OpenClaw、Hermes 共用**（详细价格与多工具配置见 [Token 中转站指南](/guide/ai-cli-commands#token-中转站推荐-astrlinkai)）。
+
+**3 步拿到密钥：**
+1. 打开 <https://app.astrlinkai.xyz/> 注册并登录账号。
+2. 先**小额充值**（比如十几、几十块测试用，跑通再按需加）。
+3. 进入后台的 **「令牌管理 / API 密钥」** 页面 → 点击新建密钥 → 复制生成的 **`sk-...` 密钥**，同时记下后台页面显示的 **接口地址（Base URL，一般以 `/v1` 结尾）**。
+
+::: danger 保护好你的密钥
+这串 `sk-` 开头的密钥就像银行卡密码，**绝对不要截图发群里，也不要上传到 GitHub**！建议为不同工具单独建一个密钥，方便看花费，万一泄露也能随时一键删掉。
+:::
+
+### 第 2 步：把 API Key 填进 Codex（二选一，推荐方法 1）
+
+#### 方法 1：用 CC Switch 点鼠标一键填好（最推荐新手！）
+不想手动找文件夹改配置？直接装一个免费开源的桌面小工具 **[CC Switch](/cc-switch/)**（本仓库已有完整安装说明）：
+1. 打开 CC Switch，左侧选中 **Codex**。
+2. 点击 **「添加提供商（Add Provider）」**。
+3. 把刚才在 AstrlinkAI 复制的 **接口地址（Base URL）** 和 **`sk-...` 密钥** 粘进去，保存并点启用。
+4. 重启 Codex 桌面端或黑框终端，直接生效！
+
+#### 方法 2：手动改配置文件（Windows & MacBook 通用）
+如果想自己动手配，Codex 桌面端和命令行版共用同一份配置文件：
+- **Windows 路径**：`C:\Users\你的电脑用户名\.codex\config.toml`
+- **MacBook 路径**：`~/.codex/config.toml`（如果 `.codex` 文件夹或文件不存在，手动新建即可）
+
+1. 用记事本或 VS Code 打开 `config.toml`，粘贴下面内容（模型名和 `base_url` 以 AstrlinkAI 后台最新显示的为准）：
+
+```toml
+model = "gpt-5.2-codex"
+model_provider = "astrlinkai"
+
+[model_providers.astrlinkai]
+name = "AstrlinkAI"
+base_url = "https://app.astrlinkai.xyz/v1"
+env_key = "ASTRLINK_API_KEY"
+wire_api = "responses"
+```
+
+2. 把你的真实 `sk-...` 密钥存进电脑环境变量（把引号里换成你复制的密钥，敲完**关掉并重开** Codex 和黑框窗口）：
 
 ```powershell
-# Windows 黑框（PowerShell）示例：
-$env:OPENAI_API_KEY = "sk-你的密钥"
-# 用第三方中转站时，把下面这行前面的 # 去掉并填上中转站地址：
-# $env:OPENAI_BASE_URL = "https://中转站网址/v1"
+# Windows（在 PowerShell 黑框里运行，永久生效）：
+setx ASTRLINK_API_KEY "sk-你的AstrlinkAI密钥"
 ```
 
 ```bash
-# MacBook 黑框（终端）示例：
-export OPENAI_API_KEY="sk-你的密钥"
-# export OPENAI_BASE_URL="https://中转站网址/v1"
+# MacBook（在终端里运行，永久生效）：
+echo 'export ASTRLINK_API_KEY="sk-你的AstrlinkAI密钥"' >> ~/.zshrc
+source ~/.zshrc
 ```
 
-::: danger 保护好你的密钥
-那串 `sk-` 开头的密钥就相当于银行卡密码，**绝对不要截图发群里，也不要传到 GitHub**！
-:::
+### 第 3 步：测试一下接通没
+重启 Codex，随便发一句：`你好，请告诉我当前这个文件夹里有哪些文件`。  
+如果它能正常回复，并且去 AstrlinkAI 后台刷新能看到刚刚的调用记录，就说明彻底接通了！
 
 ---
 
-## 三、给 AI 派活不翻车的 4 个黄金习惯
+## 四、给 AI 派活不翻车的 4 个黄金习惯
 
 新手最容易踩的坑就是：随便说了一句含糊的话，然后一路盲点“同意”，结果 AI 把不该改的文件全改了。不管用桌面端还是命令行，记住下面 4 步就能稳住：
 
@@ -96,7 +142,7 @@ AI 说“做好了”之后，务必做两件事：
 
 ---
 
-## 四、动手实战：5 分钟完成你的第一个小任务
+## 五、动手实战：5 分钟完成你的第一个小任务
 
 现在就照着做一遍，真正跑通一次全流程：
 
@@ -109,7 +155,7 @@ AI 说“做好了”之后，务必做两件事：
 
 ---
 
-## 五、本关检查清单
+## 六、本关检查清单
 
 - [ ] 成功装好了 **Codex 桌面端应用**（或命令行版）并能正常登录使用。
 - [ ] 独立跑通了上面的小任务，拿到了自己检查过的 `SUMMARY.md`。
