@@ -1,17 +1,16 @@
 # Codex & AI 极速上手指南
 
-> 零基础 5 步轻松用上最新 AI 模型（Windows & MacBook 通用）  
+> 零基础 4 步轻松用上最新 AI 模型（Windows & MacBook 通用）  
 > 🌐 **在线阅读**：<https://sekirodong.github.io/codex-ai-guide/>
 
 ---
 
-## 5 步极速上手（完整版见 [quickstart.md](quickstart.md)）
+## 4 步极速上手（完整版见 [quickstart.md](quickstart.md)）
 
-1. **解决科学上网**：还没有可看 [FlClash 安装与常见机场指南](guide/proxy.md)。
-2. **安装 ChatGPT（Codex 桌面端）**：<https://chatgpt.com/download>
-3. **安装 CC Switch**：<https://github.com/farion1231/cc-switch/releases>（普通 Windows 选 `x64.msi`，ARM Windows 选 `arm64.msi`，MacBook 选 `.dmg`）。
-4. **注册中转站并生成 API Key**：<https://astrlinkai.xyz/>（后台直达 <https://app.astrlinkai.xyz/>）。
-5. **接入并重启**：在 CC Switch 左侧选 **Codex** → 点 **「+ 添加供应商」** 填入接口地址和 `sk-...` 密钥 → 启用并**彻底重启 Codex 桌面版**即可使用！
+1. **安装 ChatGPT（Codex 桌面端）**：<https://chatgpt.com/download>
+2. **安装 CC Switch**：<https://github.com/farion1231/cc-switch/releases>（普通 Windows 选 `x64.msi`，ARM Windows 选 `arm64.msi`，MacBook 选 `.dmg`）。
+3. **注册中转站并生成 API Key**：<https://astrlinkai.xyz/>（后台直达 <https://app.astrlinkai.xyz/>）。
+4. **接入并重启**：在 CC Switch 左侧选 **Codex** → 点 **「+ 添加供应商」** 填入接口地址和 `sk-...` 密钥 → 启用并**彻底重启 Codex 桌面版**即可使用！
 
 ---
 

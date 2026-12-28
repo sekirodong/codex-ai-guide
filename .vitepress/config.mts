@@ -2,15 +2,15 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Codex & AI 极速上手',
-  description: '零基础 5 步轻松上手最新 AI 模型（Codex 桌面端 + CC Switch + AstrlinkAI），附进阶教程与多工具部署手册',
+  description: '零基础轻松上手最新 AI 模型（Codex 桌面端 + CC Switch + AstrlinkAI），附进阶教程与多工具部署手册',
   lang: 'zh-CN',
   base: '/codex-ai-guide/',
 
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '5 步极速上手', link: '/quickstart' },
-      { text: '科学上网（FlClash）', link: '/guide/proxy' },
+      { text: '极速上手', link: '/quickstart' },
+      { text: 'CC Switch', link: '/cc-switch/' },
       {
         text: '进阶与更多',
         items: [
@@ -32,9 +32,9 @@ export default defineConfig({
         {
           text: '新手必看',
           items: [
-            { text: '5 步极速上手（主教程）', link: '/quickstart' },
-            { text: '科学上网（FlClash）', link: '/guide/proxy' },
+            { text: '极速上手（主教程）', link: '/quickstart' },
             { text: 'CC Switch 下载与说明', link: '/cc-switch/' },
+            { text: 'Codex 实用技巧', link: '/learn/03-codex-practice' },
             { text: '常见问题 FAQ', link: '/faq/' },
           ],
         },
@@ -43,7 +43,7 @@ export default defineConfig({
         {
           text: '快速入口',
           items: [
-            { text: '⚡ 5 步极速上手（推荐新手先看）', link: '/quickstart' },
+            { text: '⚡ 极速上手（推荐新手先看）', link: '/quickstart' },
           ],
         },
         {
@@ -72,7 +72,7 @@ export default defineConfig({
         {
           text: '排错与求助',
           items: [
-            { text: '⚡ 5 步极速上手', link: '/quickstart' },
+            { text: '⚡ 极速上手', link: '/quickstart' },
             { text: '常见问题 FAQ', link: '/faq/' },
           ],
         },
@@ -81,8 +81,7 @@ export default defineConfig({
         {
           text: '常用准备',
           items: [
-            { text: '⚡ 5 步极速上手', link: '/quickstart' },
-            { text: 'FlClash 科学上网配置', link: '/guide/proxy' },
+            { text: '⚡ 极速上手', link: '/quickstart' },
             { text: 'Node.js / Python 环境安装', link: '/guide/prerequisites' },
             { text: 'AI CLI 命令与中转指南', link: '/guide/ai-cli-commands' },
           ],
@@ -113,7 +112,7 @@ export default defineConfig({
         {
           text: 'OpenAI Codex CLI',
           items: [
-            { text: '⚡ 5 步极速上手（桌面端）', link: '/quickstart' },
+            { text: '⚡ 极速上手（桌面端）', link: '/quickstart' },
             { text: '简介', link: '/codex/' },
             { text: '官方快速启动', link: '/codex/quickstart' },
             { text: '多系统安装教程', link: '/codex/multi-system-install' },
@@ -141,7 +140,7 @@ export default defineConfig({
         {
           text: 'CC Switch',
           items: [
-            { text: '⚡ 返回 5 步极速上手', link: '/quickstart' },
+            { text: '⚡ 返回极速上手', link: '/quickstart' },
             { text: '简介与下载', link: '/cc-switch/' },
           ],
         },

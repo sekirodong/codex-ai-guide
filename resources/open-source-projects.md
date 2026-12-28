@@ -17,7 +17,6 @@
 | **MCP Servers** | 官方参考 Server 集合（文件系统、只读查询等） | 04 MCP | [github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
 | **AnythingLLM / Dify / RAGFlow** | 个人知识库（RAG）与可视化 AI 工作流 | 04 RAG / 06 个人助手 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) · [Dify](https://github.com/langgenius/dify) · [RAGFlow](https://github.com/infiniflow/ragflow) |
 | **Qwen Code / Ollama / Aider** | 国内模型路线、本地离线模型、替代编程工具 | 02 资源选择 / 进阶对比 | [Qwen Code](https://github.com/QwenLM/qwen-code) · [Ollama](https://github.com/ollama/ollama) · [Aider](https://github.com/Aider-AI/aider) |
-| **FlClash** | 跨平台开源代理客户端（Windows / macOS / Linux / Android） | 01 环境准备 | [github.com/chen08209/FlClash](https://github.com/chen08209/FlClash) |
 
 ::: tip 本仓库已整合的多工具部署手册
 如果你想直接部署或对比更多开源 AI Agent 与管理工具，可直接查看本仓库的进阶专区：
