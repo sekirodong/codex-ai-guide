@@ -18,8 +18,8 @@ hero:
 
 features:
   - icon: 🚀
-    title: 4 步极速上手
-    details: 装 Codex 桌面端 → 装 CC Switch → 拿 AstrlinkAI 密钥 → 一键接入并重启开用。
+    title: 5 步极速上手
+    details: 自行解决科学上网 → 装 Codex 桌面端 → 装 CC Switch → 拿 AstrlinkAI 密钥 → 一键接入并重启开用。
     link: /quickstart
     linkText: 马上开始
 
