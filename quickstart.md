@@ -20,13 +20,25 @@
 
 **注册与登录账号：**
 1. 打开应用，**直接用 Google 邮箱（Gmail）注册 / 登录**即可（没有 Gmail 也可以去 <https://accounts.google.com/> 直接注册一个）。
-2. **如果用 Google 邮箱注册后遇到需要收短信验证码**：可以参考 SMS 接码平台获取临时虚拟号，例如：
-   - **[HeroSMS（中文界面）](https://hero-sms.com/cn)**
-   - 更多接码平台索引与风险说明见：[账号验证与 SMS 接码参考](/resources/sms-and-account-safety)
+2. **如果注册后遇到需要收海外短信验证码**：看下面的「SMS 接码平台参考」或直接使用 **[HeroSMS（中文界面）](https://hero-sms.com/cn)**。
 
-::: tip 账号验证提醒
-- 临时接码平台属于第三方服务，**不保证**每个号码都能通过平台验证；
-- 不要用临时接码号码绑定支付方式、云盘或重要个人资产，注册规则请以平台最新提示为准。
+---
+
+## 补充：SMS 接码平台参考（注册遇到手机验证时用）
+
+如果用 Google 邮箱注册后弹出手机号验证，可以参考以下虚拟手机号接码平台（完整类型区别与官方规则见 [账号验证与 SMS 接码详情](/resources/sms-and-account-safety)）：
+
+| 接码平台 | 说明 | 入口 |
+| :--- | :--- | :--- |
+| **HeroSMS** | 支持中文界面的虚拟手机号接码平台，操作直观 | [前往 HeroSMS](https://hero-sms.com/cn) |
+| **5SIM** | 按国家/服务选择的一次性接码号码 | [前往 5SIM](https://5sim.net/) |
+| **SMSPool** | 临时号码与长期租号选项 | [前往 SMSPool](https://www.smspool.net/) |
+| **OnlineSIM** | 多国家号码和租用服务 | [前往 OnlineSIM](https://onlinesim.io/) |
+| **TextVerified** | 临时号码及租用服务 | [前往 TextVerified](https://www.textverified.com/) |
+
+::: tip 账号安全提醒
+- 临时接码平台属于第三方服务，**不保证**每个号码都能通过平台验证，库存与通过率会动态变化；
+- 不要用公共/临时接码号码绑定支付方式、云盘或重要个人资产，具体以平台官方最新验证规则为准。
 :::
 
 ---

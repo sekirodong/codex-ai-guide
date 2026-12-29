@@ -32,7 +32,8 @@ export default defineConfig({
         {
           text: '新手必看',
           items: [
-            { text: '极速上手（主教程）', link: '/quickstart' },
+            { text: '5 步极速上手（主教程）', link: '/quickstart' },
+            { text: 'SMS 接码平台与账号验证', link: '/resources/sms-and-account-safety' },
             { text: 'CC Switch 下载与说明', link: '/cc-switch/' },
             { text: 'Codex 实用技巧', link: '/learn/03-codex-practice' },
             { text: '常见问题 FAQ', link: '/faq/' },
