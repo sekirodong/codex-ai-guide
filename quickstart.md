@@ -1,6 +1,6 @@
 # 零基础轻松上手最新 AI（5 步极速教程）
 
-> 不用懂代码、不用敲黑框命令，照着下面 **5 步点鼠标**，5 分钟就能在 Windows 或 MacBook 上用上最新的 Codex / AI 模型。
+> 不用懂代码、不用敲黑框命令，照着下面 **5 步看图点鼠标**，5 分钟就能在 Windows 或 MacBook 上用上最新的 Codex / AI 模型。
 
 ---
 
@@ -59,9 +59,12 @@
 CC Switch 是一个免费开源的小工具，用来帮你把 API Key 一键填进 Codex，不用自己找文件改配置。
 
 - **官方下载页**：<https://github.com/farion1231/cc-switch/releases>
+  - 打开页面后默认只显示前几个 Linux 文件，**先滑到底部点 `Show all 25 assets` 展开全部安装包**：
   - **普通 Windows 电脑（绝大多数）**：下载带 `Windows-x64.msi` 的文件，双击安装；
   - **ARM 芯片 Windows 电脑**：下载带 `Windows-arm64.msi` 的文件；
   - **MacBook**：下载 `.dmg` 文件，拖进「应用程序」即可。
+
+![展开 CC Switch 全部安装包并下载对应系统版本](/images/quickstart/01-cc-switch-download.png)
 
 ---
 
@@ -69,12 +72,18 @@ CC Switch 是一个免费开源的小工具，用来帮你把 API Key 一键填�
 
 打开中转站，拿一串用来调用最新模型的密钥（按量计费，用多少扣多少）：
 
-- **站点地址**：<https://astrlinkai.xyz/>（后台直达：<https://app.astrlinkai.xyz/>）
+- **站点地址**：<https://astrlinkai.xyz/>
 
-操作只需 3 下：
-1. 注册并登录账号，先**小额充值**（比如十几块钱试水）。
-2. 进入后台的 **「令牌管理 / API 密钥」**，点新建密钥。
-3. 复制生成的 **`sk-...` 密钥** 和后台显示的 **接口地址（Base URL）**。
+1. 注册登录并先**小额充值**（在左侧「钱包」充值十几块钱试水即可）。
+2. 点左侧 **「API 密钥」** → 点右上角蓝色 **「+ 创建 API 密钥」**。
+
+![Astrlink AI 后台进入 API 密钥并新建](/images/quickstart/02-astrlink-keys.jpg)
+
+3. 在弹出的窗口里：**填个好记的名称（如 `codex`）→ 选分组 → 过期时间点「永不」→ 点右下角「保存更改」**，列表里就会出现一条「已启用」的新密钥。
+
+![填写名称、分组与过期时间并保存生成密钥](/images/quickstart/03-astrlink-create-key.jpg)
+
+4. 回到上一步的列表，点击新密钥右侧的**复制小图标**，复制那串 `sk-...` 密钥备用。
 
 ::: warning 注意
 `sk-...` 密钥就像密码，**千万不要截图发给别人**。
@@ -84,19 +93,44 @@ CC Switch 是一个免费开源的小工具，用来帮你把 API Key 一键填�
 
 ## 第 5 步：把 API Key 填进 CC Switch，重启 Codex 开用
 
-1. 打开 **CC Switch**，在最左侧点一下 **Codex**。
-2. 点右上角橙色的 **「+ 添加供应商」**，把刚才复制的 **接口地址** 和 **`sk-...` 密钥** 填进去，保存并点启用（看到右侧显示「使用中」就对了）。
-3. **关键一步：彻底重启 Codex 桌面版！**
-   - 直接点 CC Switch 界面提示栏右侧的 **「重启 Codex 桌面版」** 按钮；
-   - 或者手动彻底退出再重开（**MacBook 上必须按 `Cmd + Q` 彻底退出，只点左上角红叉关窗口不行**）。
-4. 重新打开 Codex，就能直接用最新模型聊天和干活了！
+### 5.1 打开 CC Switch 并点击添加供应商
+打开 **CC Switch**，左侧先点选 **Codex（OpenAI 图标）**，再点右上角橙色的 **「+ 添加供应商」**。
+
+![在 CC Switch 左侧选择 Codex 并点击添加供应商](/images/quickstart/04-cc-switch-codex-home.png)
+
+### 5.2 填写 AstrlinkAI 信息并获取模型列表
+按下面 5 处依次填入：
+1. **名称**：随便起一个（如 `astrlink`）
+2. **官网链接**：`https://astrlinkai.xyz`
+3. **API Key**：粘贴第 4 步复制的 `sk-...` 密钥
+4. **API 请求地址**：`https://astrlinkai.xyz/v1`（注意末尾带 `/v1`）
+5. 填完点击 **「获取模型列表」**，拉取成功后按钮会变成 **「选择模型」**。
+
+![填写供应商名称、网址、API Key 与 /v1 请求地址](/images/quickstart/05-cc-switch-add-form.png)
+
+### 5.3 勾选全部模型、选默认模型并保存
+1. 点击 **「选择模型」**，在弹出的窗口里点右上角 **「全选」** 把最新模型都勾上，再点右下角橙色 **「应用」**。
+
+![勾选全部可用模型并点击应用](/images/quickstart/07-cc-switch-models.jpg)
+
+2. 回到表单，在 **「默认模型」** 下拉框里挑一个主力模型（例如最新 GPT 系列），最后点右下角橙色 **「添加」** 保存配置。
+
+![填完后的正确效果与选择默认模型后点击添加](/images/quickstart/06-cc-switch-filled.png)
+
+### 5.4 切换启用并彻底重启 Codex
+1. 回到列表后，找到刚才新加的配置，点击它右侧的 **三角形「切换」按钮**；
+2. 看到这一行边框变蓝、右侧显示 **「● 使用中」**，就说明切换成功了；
+3. **最关键一步：彻底退出并重新打开 Codex 桌面版**（MacBook 上必须按 `Cmd + Q` 彻底退出，只关窗口不行）。重启完成后就可以直接使用最新模型了！
+
+![点击三角形切换为使用中并重启 Codex 桌面版](/images/quickstart/08-cc-switch-activate.png)
 
 ---
 
-## 遇到卡点？看这 2 条就够了
+## 遇到卡点？看这 3 条就够了
 
-1. **Windows 安装 CC Switch 提示不兼容**：看清芯片版本，绝大多数 Windows 电脑选 `x64.msi`，不要误下成 `arm64.msi`。
-2. **在 CC Switch 填完密钥后 Codex 没反应**：一定把 Codex **彻底退出再重新打开**（不能只最小化或关窗口）。
+1. **GitHub 找不到 Windows 安装包**：记得滑到 Assets 最底下点一下 `Show all 25 assets` 展开全部文件；绝大多数 Windows 电脑选 `x64.msi`，不要误下成 `arm64.msi`。
+2. **点「获取模型列表」报错**：检查 `API 请求地址` 末尾是否漏了 `/v1`（正确写法：`https://astrlinkai.xyz/v1`），以及 `sk-...` 密钥前后有没有多粘空格。
+3. **在 CC Switch 切换成「使用中」后 Codex 还是旧模型**：一定要把 Codex **彻底退出再重新打开**（不能只最小化或关窗口）。
 
 ---
 
