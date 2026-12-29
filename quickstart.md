@@ -4,13 +4,24 @@
 
 ---
 
-## 第 1 步：安装 Codex（ChatGPT 桌面端）
+## 第 1 步：安装并注册登录 Codex（ChatGPT 桌面端）
 
 打开官方下载页，把客户端装到电脑上：
 
 - **官方下载页**：<https://chatgpt.com/download>（Codex 已集成在官方桌面应用中）
   - **Windows**：下载安装包直接双击安装，或在页面点 Microsoft Store 安装。
   - **MacBook**：下载 `.dmg` 文件，双击把图标拖进「应用程序」即可。
+
+**注册与登录账号：**
+1. 打开应用，**直接用 Google 邮箱（Gmail）注册 / 登录**即可（没有 Gmail 也可以去 <https://accounts.google.com/> 直接注册一个）。
+2. **如果用 Google 邮箱注册后遇到需要收短信验证码**：可以参考 SMS 接码平台获取临时虚拟号，例如：
+   - **[HeroSMS（中文界面）](https://hero-sms.com/cn)**
+   - 更多接码平台索引与风险说明见：[账号验证与 SMS 接码参考](/resources/sms-and-account-safety)
+
+::: tip 账号验证提醒
+- 临时接码平台属于第三方服务，**不保证**每个号码都能通过平台验证；
+- 不要用临时接码号码绑定支付方式、云盘或重要个人资产，注册规则请以平台最新提示为准。
+:::
 
 ---
 

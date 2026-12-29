@@ -7,7 +7,7 @@
 
 ## 4 步极速上手（完整版见 [quickstart.md](quickstart.md)）
 
-1. **安装 ChatGPT（Codex 桌面端）**：<https://chatgpt.com/download>
+1. **安装并登录 ChatGPT（Codex 桌面端）**：<https://chatgpt.com/download>（可直接用 Google 邮箱注册登录；如触发短信验证，可参考 [HeroSMS](https://hero-sms.com/cn) 等 [SMS 接码平台索引](resources/sms-and-account-safety.md)）。
 2. **安装 CC Switch**：<https://github.com/farion1231/cc-switch/releases>（普通 Windows 选 `x64.msi`，ARM Windows 选 `arm64.msi`，MacBook 选 `.dmg`）。
 3. **注册中转站并生成 API Key**：<https://astrlinkai.xyz/>（后台直达 <https://app.astrlinkai.xyz/>）。
 4. **接入并重启**：在 CC Switch 左侧选 **Codex** → 点 **「+ 添加供应商」** 填入接口地址和 `sk-...` 密钥 → 启用并**彻底重启 Codex 桌面版**即可使用！
